@@ -3,8 +3,8 @@ class Allelix < Formula
 
   desc "Offline-first, privacy-preserving genotype analysis toolkit"
   homepage "https://allelix.io"
-  url "https://files.pythonhosted.org/packages/c5/45/8ae37fd82fed546a52c41d502afda2acfaea3cbade03552ee2d7fdfae5e7/allelix-3.0.0.tar.gz"
-  sha256 "585e5967ae3397558695818be03c89a1bf8116a0b88a21ef8072362a8bf3264f"
+  url "https://files.pythonhosted.org/packages/9e/72/c87b67071986a7ecbb14587cc1977fb1c27d469c6c9da41a08648249798e/allelix-3.0.1.tar.gz"
+  sha256 "1b934c6e5a1bb6b6f4a128336043c6b3c2012d4503ab9bf690695ad7092d8123"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.12"
